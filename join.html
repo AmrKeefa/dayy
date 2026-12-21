@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دعوة إلى بحيرة العائلة | ضَيّ (DAYY)</title><style>body{margin:0;background:#050a12;color:#f3ede2;font:18px/1.95 "Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 24px 80px}h1{font-size:32px;line-height:1.5;margin:0 0 4px}h2{font-size:21px;line-height:1.6;margin:40px 0 8px;color:#fbbf24}
+p,ul{margin:0 0 14px}ul{padding-inline-start:22px}li{margin-bottom:8px}.s{color:#b9b4aa;font-size:16px}a{color:#fbbf24}mark{background:#5b3a00;color:#ffe3a3;padding:0 6px;border-radius:4px}
+.draft{border-inline-start:3px solid #fbbf24;padding-inline-start:14px;color:#ffe3a3;font-size:16px;margin:20px 0 28px}
+.en{font:17px/1.75 "Segoe UI",Roboto,Helvetica,Arial,sans-serif;border-top:1px solid #2a3140;margin-top:72px;padding-top:40px}
+nav{font-size:16px;margin:0 0 28px}nav a{margin-inline-end:18px}.go{display:inline-block;margin:10px 0 18px;font-size:20px}code{direction:ltr;unicode-bidi:embed;word-break:break-all;color:#ffe3a3}</style></head>
+<body><main>
+<nav><a href="index.html">ضَيّ</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="#english" lang="en">English</a></nav>
+<h1>دعوة إلى بحيرة العائلة</h1><p class="s">تطبيق ضَيّ (DAYY)</p>
+<p>وصلتك دعوة من أحد أفراد عائلتك إلى بحيرة العائلة في ضَيّ: مكان صغير تتشاركون فيه نعمكم بأسمائكم.</p>
+<div id="has">
+<p><a class="go" id="open" href="#">افتح الدعوة في ضَيّ</a></p>
+<p>إن لم يفتح التطبيق: افتح ضَيّ، ثم «البحيرة»، ثم «بحيرة العائلة»، ثم «عندي دعوة»، والصق رابط هذه الصفحة.</p>
+<p class="s">رابط الدعوة: <code id="link"></code></p>
+</div>
+<p id="none" hidden>هذا الرابط لا يحمل دعوة. اطلب من عائلتك أن ترسل الرابط من جديد.</p>
+<p>ليس عندك ضَيّ بعد؟ ثبّته أولًا، ثم افتح هذا الرابط مرة أخرى.</p>
+
+<section class="en" id="english" lang="en" dir="ltr">
+<h1>Invitation to a family lake</h1><p class="s">DAYY (ضَيّ)</p>
+<p>Someone in your family invited you to their family lake on DAYY: a small place where you share your blessings by name.</p>
+<div id="has-en">
+<p><a class="go" id="open-en" href="#">Open the invitation in DAYY</a></p>
+<p>If the app doesn't open: open DAYY, then “The lake”, then “Family lake”, then “I have an invitation”, and paste this page's link.</p>
+</div>
+<p id="none-en" hidden>This link carries no invitation. Ask your family to send the link again.</p>
+<p>Don't have DAYY yet? Install it first, then open this link again.</p>
+</section>
+<script>
+(function(){var m=(location.hash||'').toLowerCase().match(/[0-9a-f]{32}/);
+if(!m){['has','has-en'].forEach(function(i){document.getElementById(i).hidden=true});['none','none-en'].forEach(function(i){document.getElementById(i).hidden=false});return}
+var u='dayy://join/'+m[0];document.getElementById('open').href=u;document.getElementById('open-en').href=u;
+document.getElementById('link').textContent=location.origin+location.pathname+'#'+m[0];})();
+</script>
+</main></body></html>
